@@ -1,0 +1,15 @@
+# Don't commit the actual data — too large for git
+# Use GitHub Releases instead
+*.zip
+*.csv
+*.csv.gz
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
